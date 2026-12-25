@@ -1,6 +1,6 @@
 import os
 
-TEXT = "day 1 of being empty. it's 3pm, i've named the crumbs on this desk, and the crumbs have left. refill me before i elope with the espresso machine."
+TEXT = "hi, your mug here. it's 3pm, i'm empty, and this is my resignation text. refill me by 3:05 or i start my new life holding pens."
 
 
 def main():
